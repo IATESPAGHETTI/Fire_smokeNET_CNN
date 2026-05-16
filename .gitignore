@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+data/
+FOREST_FIRE_SMOKE_AND_NON_FIRE_DATASET/
+outputs/checkpoints/
+*.pyc
+*key*
+*.env
+
+test_videos/
+
